@@ -1,0 +1,171 @@
+# AI Agent With Memory
+
+## Overview
+
+AI Agent With Memory is a Python-based intelligent assistant that can remember user information across conversations. The agent uses Google's Gemini API for generating responses and SQLite for storing persistent memories.
+
+The project also includes a built-in calculator tool and a Streamlit interface for interactive conversations.
+
+---
+
+## Features
+
+* Persistent memory using SQLite
+* Google Gemini AI integration
+* Automatic memory storage
+* Calculator tool
+* Interactive Streamlit UI
+* Chat history
+* Modular Python architecture
+
+---
+
+## Technologies Used
+
+* Python
+* Streamlit
+* Google Gemini API
+* SQLite
+* python-dotenv
+
+---
+
+## Project Structure
+
+AI-Agent-With-Memory/
+
+├── agent.py
+
+├── app.py
+
+├── database.py
+
+├── memory.py
+
+├── tools.py
+
+├── test_memory.py
+
+├── test_tools.py
+
+├── test_agent.py
+
+├── test_agent_v2.py
+
+├── requirements.txt
+
+├── .gitignore
+
+└── README.md
+
+---
+
+## How It Works
+
+### Memory System
+
+The AI agent automatically stores user information such as:
+
+* My name is...
+* I am...
+* My favorite...
+
+These memories are saved in an SQLite database and used to personalize future responses.
+
+### Calculator Tool
+
+The agent can evaluate mathematical expressions.
+
+Example:
+
+calc: 25*40
+
+Output:
+
+1000
+
+### AI Responses
+
+The agent retrieves stored memories and includes them in the prompt before sending the user's question to Gemini.
+
+---
+
+## Installation
+
+### Clone the repository
+
+git clone https://github.com/your-username/AI-Agent-With-Memory.git
+
+### Install dependencies
+
+pip install -r requirements.txt
+
+### Create a .env file
+
+GEMINI_API_KEY=YOUR_API_KEY
+
+### Initialize the database
+
+python database.py
+
+### Run the Streamlit application
+
+streamlit run app.py
+
+---
+
+## Example Usage
+
+User:
+
+My name is Sharanya
+
+The agent stores this memory.
+
+Later:
+
+What is my name?
+
+The agent retrieves the stored information and answers accordingly.
+
+Calculator example:
+
+calc: 50+20
+
+Output:
+
+70
+
+---
+
+## Future Improvements
+
+* Semantic memory search
+* Long-term and short-term memory separation
+* Vector database integration
+* Memory editing and deletion
+* Multi-tool AI agents
+* Conversation summarization
+* Retrieval-Augmented Generation (RAG)
+
+---
+
+## Learning Outcomes
+
+This project demonstrates:
+
+* AI agent development
+* Persistent memory management
+* Prompt engineering
+* Tool integration
+* SQLite database operations
+* Streamlit application development
+* Gemini API integration
+
+---
+
+## Author
+
+Sharanya Reddy
+
+A Python and AI enthusiast exploring intelligent agent development and practical AI applications.
